@@ -1,0 +1,7 @@
+{
+  "name": "black box ip",
+  "description": "A high-performance health-monitoring dashboard that integrates real-time smartwatch data, detects critical vital imbalances, and automatically identifies nearest hospitals for emergency routing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
